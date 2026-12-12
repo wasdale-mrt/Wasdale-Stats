@@ -49,7 +49,7 @@ repository.
 - **Alerts count** as call-outs, with Full Team and Limited.
 - **Sensitive root causes** (Suicide, Body Recovery) are **shown as tagged**.
 - **Suicide held back until year end (23 Nov 2026, Lee as team leader).**
-  For the current year, "Suicide" is not shown anywhere: dashboard, map or
+  For the current year, "Suicide/Suicide attempt" is not shown anywhere: dashboard, map or
   popups. It shows for a year once that year has ended (from 1 January).
   The call-out still counts in the totals. Last year's figure is also left
   out of the this-year chart, so it never reads "0 vs N". Reason: media could

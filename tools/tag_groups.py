@@ -26,7 +26,7 @@ TYPE = {
 # root cause chart.
 ROOT_CAUSE = {
     3096: "Body Recovery",
-    4365: "Suicide",
+    4365: "Suicide/Suicide attempt",
     2993: "Medical Emergency",
     2594: "Injured",
     2590: "Crag Fast",
@@ -39,8 +39,19 @@ ROOT_CAUSE = {
     2301: "Equipment Failure",
     4200: "Unwell",
     2994: "Ambulance Assist",
+    # Old combined tag, renamed "OLD - DO NOT USE" in D4H on 12 Dec 2026.
+    # Kept so past call-outs still show it.
     2299: "3rd party report (whistles, shouts, lights)",
+    # LDSAMRA root causes added in D4H on 12 Dec 2026.
+    5421: "3rd Party reporting Whistles",
+    5422: "3rd Party reporting Shouts",
+    5423: "3rd Party reporting Lights",
+    5424: "3rd Party reporting overdue",
+    5425: "3rd Party reporting no contact for a while",
+    5419: "iPhone/Watch SOS",
+    5420: "Garmin SOS",
     2996: "Assistance Requested",
+    5426: "False alarm / Accidental call",
 }
 
 PLACE = {
@@ -89,7 +100,7 @@ PLACE = {
 # 23 Nov 2026). This year's call-outs do not show them anywhere: not on the
 # dashboard, not on the map. They appear for a year once that year has
 # ended (from 1 January). The call-out itself still counts as normal.
-HELD_BACK = {"Suicide"}
+HELD_BACK = {"Suicide/Suicide attempt"}
 
 # Swiftwater and rope course topics, plus "Swiftwater Training".
 TRAINING = set(range(3060, 3096)) | {2673}
