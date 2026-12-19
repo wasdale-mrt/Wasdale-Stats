@@ -1,0 +1,25 @@
+# One-off winter attendance check. Runs when the winter-check branch is pushed.
+# Read only. The log is public, so it prints counts only.
+
+name: Winter attendance check (read only)
+
+on:
+  push:
+    branches: [winter-check]
+
+permissions:
+  contents: read
+
+jobs:
+  winter:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Read D4H (no changes made)
+        env:
+          D4H_TOKEN: ${{ secrets.D4H_TOKEN }}
+        run: python tools/winter_attendance.py
